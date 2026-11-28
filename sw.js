@@ -1,4 +1,4 @@
-const CACHE_NAME = 'agenda-escolar-v2';
+const CACHE_NAME = 'organizador-personal-v3';
 const APP_SHELL = [
   './',
   './index.html',
@@ -166,7 +166,7 @@ self.addEventListener('push', (event) => {
     data = { body: event.data ? event.data.text() : '' };
   }
 
-  const title = data.title || 'Agenda Escolar';
+  const title = data.title || 'Organizador Personal';
   const options = {
     body: data.body || 'Tienes una actualización nueva.',
     icon: data.icon || './icons/icon-192.png',

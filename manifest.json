@@ -1,7 +1,7 @@
 {
-  "name": "Agenda Escolar",
-  "short_name": "Agenda",
-  "description": "Tu horario, tareas, eventos y recordatorios en un solo lugar, incluso sin internet.",
+  "name": "Organizador Personal",
+  "short_name": "Organizador",
+  "description": "Organiza horarios, tareas, eventos y recordatorios en un solo lugar, incluso sin internet.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

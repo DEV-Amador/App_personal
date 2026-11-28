@@ -1,5 +1,5 @@
 /* ============================================================
-   Agenda Escolar — lógica de la app
+   Organizador Personal — lógica de la app
    Almacenamiento: IndexedDB (con respaldo automático a localStorage
    si el navegador no soporta IndexedDB).
    ============================================================ */
@@ -665,7 +665,7 @@ async function activarNotificaciones() {
 
   await registrarRevisionPeriodica();
   await actualizarEstadoNotificaciones();
-  await registration.showNotification('Agenda Escolar', {
+  await registration.showNotification('Organizador Personal', {
     body: 'Las notificaciones están activadas.',
     icon: './icons/icon-192.png',
     badge: './icons/icon-192.png',
@@ -723,7 +723,7 @@ document.getElementById('install-btn').addEventListener('click', async () => {
 });
 window.addEventListener('appinstalled', () => {
   document.getElementById('install-btn').classList.remove('show');
-  toast('Agenda instalada');
+  toast('Organizador Personal instalado');
 });
 
 /* ---------- Service worker (funcionamiento sin internet) ---------- */
